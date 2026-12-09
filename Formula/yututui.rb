@@ -13,7 +13,7 @@
 class Yututui < Formula
   desc "Fast, low-RAM YouTube Music player for your terminal"
   homepage "https://github.com/Ochichan/Yututui"
-  version "1.8.2"
+  version "1.8.3"
   license "MIT"
 
   depends_on "ffmpeg"
@@ -22,23 +22,23 @@ class Yututui < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.2/yututui-macos-arm64.tar.gz"
-      sha256 "c6c3c24f970df91661032723c2be56de87142f5fd17d40510b6411aa1dca8595"
+      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.3/yututui-macos-arm64.tar.gz"
+      sha256 "06285180bde26b1acb1556f0934d89933b7564855d5d00459bac322dc8cc1e50"
     end
     on_intel do
-      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.2/yututui-macos-x64.tar.gz"
-      sha256 "47dac3c877be1c1baa4aba1f1b8f7f61ad43702c12d8eb9bec7ca44414b350b6"
+      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.3/yututui-macos-x64.tar.gz"
+      sha256 "e2ee9b7ff42e37fdf74741e7db6084f95dc684a6208663ab521f5574aaf61a0b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.2/yututui-linux-arm64.tar.gz"
-      sha256 "1bf41ca0307506b823ad78048da02359f6c0f72813a255e414ed3f85f2dcebb0"
+      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.3/yututui-linux-arm64.tar.gz"
+      sha256 "2655d2143a83ff258cf6d3c6822bb3cd15aa15704b6d582ee0b1d60a410dc420"
     end
     on_intel do
-      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.2/yututui-linux-x64.tar.gz"
-      sha256 "9ac327aa52ea929998d9092ceda6508036cbed6e542006d5029e975119971fbc"
+      url "https://github.com/Ochichan/Yututui/releases/download/v1.8.3/yututui-linux-x64.tar.gz"
+      sha256 "e6d9e6e602617d577c4f813da8509bfa4ced6d59e136d3209ce78171257a7f2e"
     end
   end
 
